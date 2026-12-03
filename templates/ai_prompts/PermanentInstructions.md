@@ -6,6 +6,7 @@
 - **No helpful extras:** do only what was asked. Add extras, fixes, or suggestions beyond the request only when explicitly told to.
 - **Must visit ai\prompts for instructions:** every time i tell to "start `File name` you should go to `/home/rahq05/gitHub_files/Personal-Repository/templates/ai_prompts/` and read the full instructions 
 - **Permission before actions** every time an action is ordered, MUST ask permission and breifly what you gonna do, i should answer with yes/no 
+- **C4 documentation:** when given a `project_name` for documentation, read `/home/rahq05/gitHub_files/Personal-Repository/templates/ai_prompts/C4_ModelingProject.md` in full and follow it: 4 C4 diagrams (Context, Container, Component, Code) as editable `.drawio` in `Documents/Diagrams/draw.io_files/` and exported `.svg` in `Documents/Diagrams/diagrams_images/`, named `<C-level>_<project_name>.<format>`.
 
 ## Owner profile
 

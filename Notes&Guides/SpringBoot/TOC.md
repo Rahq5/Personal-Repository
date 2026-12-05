@@ -38,3 +38,7 @@
 - [OpenAPI Documentation — Contact API](02-OpenAPI-Documentation.md)
 - [API Testing — MockMVC](03-API-Testing-MockMVC.md)
 - [Break Point Sessions](04-Break-Point-Sessions.md) *(heading only — no content in source file)*
+
+## 07. Spring AI
+- [Spring AI — Introduction](Spring-AI/introduction.md)
+- [Prompt Enhancer with Spring AI](Spring-AI/Prompt%20Enhancer%20with%20Spring%20AI.md)

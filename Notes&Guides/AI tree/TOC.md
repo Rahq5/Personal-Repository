@@ -189,6 +189,16 @@
 - [[Prompt Enhancer#7) Why We Needed `Prompt Enhancer`|Why We Needed It]]
 - [[Prompt Enhancer#References|References]]
 
+## Prompt Design
+- [[Prompt Design#1) What is `Prompt Design`|What Is Prompt Design]]
+- [[Prompt Design#2) `Prompt Design` Properties|Properties]]
+- [[Prompt Design#3) `Prompt Design` Assumptions & Expectations|Assumptions & Expectations]]
+- [[Prompt Design#4) How `Prompt Design` Works / Operate|How It Works]]
+- [[Prompt Design#5) `Prompt Design` Use Cases|Use Cases]]
+- [[Prompt Design#6) Pros & Cons|Pros & Cons]]
+- [[Prompt Design#7) Why We Needed `Prompt Design`|Why We Needed It]]
+- [[Prompt Design#References|References]]
+
 ## NLP
 - [[Natural Language Processing#Intro|Intro]]
 - [[Natural Language Processing#Problem and fix|Problem and Fix]]

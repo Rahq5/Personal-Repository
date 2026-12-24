@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "introduction"
+              "title": "IO-Streams"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -190,6 +190,11 @@
   },
   "active": "31d9dc1ea52c8d64",
   "lastOpenFiles": [
+    "Notes&Guides/Java_&_SpringBoot/File_IO/TOC.md",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/java.NIO.files",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/importantAboutPackages.md",
     "Notes&Guides/SpringBoot/Spring-AI/introduction.md",
     "Notes&Guides/SpringBoot/Spring-AI/Prompt Enhancer with Spring AI.md",
     "Notes&Guides/SpringBoot/Media/Untitled Diagram.jpg",
@@ -216,10 +221,6 @@
     "Notes&Guides/SpringBoot/04-Spring-Security/02-Spring-Security-Intro.md",
     "Notes&Guides/SpringBoot/04-Spring-Security/01-Intro to WebSec.md",
     "Notes&Guides/SpringBoot/03-Layered-Architecture/07-Field-Validation-Error-Handling.md",
-    "Notes&Guides/SpringBoot/03-Layered-Architecture/06-Exception-Handling.md",
-    "Notes&Guides/SpringBoot/03-Layered-Architecture/05-REST-API.md",
-    "Notes&Guides/SpringBoot/03-Layered-Architecture/04-Integration-Testing.md",
-    "Notes&Guides/SpringBoot/03-Layered-Architecture/03-DI-Unit-Testing.md",
     "Notes&Guides/SpringBoot/Spring-AI",
     "Notes&Guides/SpringBoot/Media",
     "Notes&Guides/SpringBoot/Extra",
@@ -229,7 +230,6 @@
     "Notes&Guides/SpringBoot/04-Spring-Security",
     "Notes&Guides/SpringBoot/03-Layered-Architecture",
     "Notes&Guides/SpringBoot/02-MVC",
-    "Notes&Guides/SpringBoot/01-Introduction",
     "Notes&Guides/Linux/Linux-cheat-sheet/images/permissions.png"
   ]
 }

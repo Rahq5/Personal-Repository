@@ -119,13 +119,13 @@
   - [Axios upload](Extra/SpringBoot-FileUpload-Streaming-Guide.md#axios-upload)
 
 ## File I/O
-- [File I/O Intro](File_IO/introduction.md)
-  - [What is File I/O](File_IO/introduction.md#1-what-is-file-io-in-java-and-spring-boot)
-  - [Properties](File_IO/introduction.md#2-file-io-properties-design-properties)
-  - [How it works](File_IO/introduction.md#4-how-file-io-works--operates-java--spring-boot)
-  - [Use cases](File_IO/introduction.md#5-file-io-use-cases)
-  - [Pros & Cons](File_IO/introduction.md#6-pros--cons)
-  - [References](File_IO/introduction.md#references)
+- [File I/O Intro](01-introduction.md)
+  - [What is File I/O](01-introduction.md#1-what-is-file-io-in-java-and-spring-boot)
+  - [Properties](01-introduction.md#2-file-io-properties-design-properties)
+  - [How it works](01-introduction.md#4-how-file-io-works--operates-java--spring-boot)
+  - [Use cases](01-introduction.md#5-file-io-use-cases)
+  - [Pros & Cons](01-introduction.md#6-pros--cons)
+  - [References](01-introduction.md#references)
 
 ## Spring AI
 - [Spring AI Intro](Spring-AI/introduction.md)

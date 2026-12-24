@@ -137,3 +137,69 @@ public class CopyCharacters {
 
 # Buffered Streams
 https://docs.oracle.com/javase/tutorial/essential/io/buffers.html
+
+previous examples used unbuffered I\O which means each byte needs it's own trip on the OS from being readed to writing and that is expensive and less efficient
+
+so to reduce this overhead we use **buffer** which is a known memory area that inputStreaming reads bytes and save it to this buffer until the buffer fills up then the writer consumes the buffer and writed everything inside it to the destination file.
+
+so to convert a program from using unbuffered stream to buffered , you just gonna modify the constructor invocation to buffered ones. 
+
+using the same example from previous sections:
+```java
+public void streamBytes()throws IOException{
+
+	
+	inputStream = new FileReader("xanadu.txt");
+    outputStream = new FileWriter("characteroutput.txt");
+    
+```
+
+To:
+```java
+BufferedInputStream in = new BufferedInputStream(new FileInputStream("Xadnu.txt")) ;
+
+BufferedOutputStream out = new BufferedOutputStream(new FileOutputStream("output.txt")) ;
+```
+
+and FUALLAH  it's using buffers now , when u debug u gonna see a difference that in this buffered object u gonna see a new content called buffer 
+
+## Flushing buffered stream 
+as we learnt before , the system reads bytes into buffer until buffer gets full, then starts writing to destination file but sometimes i dont want the buffer to fill and i want to write immediately so instead i use **Flush**. 
+Flush is the method that enforces outputStream to immediately write to file destination
+and here's an example:
+
+```java
+public class FlushExample {
+public static void main(String[] args) {
+    try (FileOutputStream fileOut = new FileOutputStream("output.txt");
+             
+    BufferedOutputStream bufferedOut = new BufferedOutputStream(fileOut)) {
+
+        String text = "Important log entry";
+            
+		// Data is written to the memory buffer, NOT the file yet
+		bufferedOut.write(text.getBytes());
+
+        // Forces the buffer to empty its contents into output.txt right now
+        bufferedOut.flush(); 
+
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+
+```
+
+
+
+
+# Scan and Format
+In Java I/O, **scanning and formatting** are ==the two primary ways programs handle human-readable text data==: **scanning** breaks raw text input into distinct pieces (tokens) and parses them into primitive types, while **formatting** converts raw data values into neatly arranged, readable text output. 
+
+## Scanning
+https://docs.oracle.com/javase/tutorial/essential/io/scanning.html
+
+## Formatting
+
+

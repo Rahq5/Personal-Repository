@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/01-introduction.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "IO-Streams"
+              "title": "01-introduction"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/01-introduction.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -190,9 +190,10 @@
   },
   "active": "31d9dc1ea52c8d64",
   "lastOpenFiles": [
+    "Notes&Guides/Java_&_SpringBoot/File_IO/02-IO_Streams.md",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/03-java.NIO.File.md",
     "Notes&Guides/Java_&_SpringBoot/File_IO/TOC.md",
-    "Notes&Guides/Java_&_SpringBoot/File_IO/IO-Streams.md",
-    "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
+    "Notes&Guides/Java_&_SpringBoot/File_IO/01-introduction.md",
     "Notes&Guides/Java_&_SpringBoot/File_IO/java.NIO.files",
     "Notes&Guides/Java_&_SpringBoot/File_IO/importantAboutPackages.md",
     "Notes&Guides/SpringBoot/Spring-AI/introduction.md",
@@ -220,7 +221,6 @@
     "Notes&Guides/SpringBoot/04-Spring-Security/03-Token_Based_Authentiation_(JWT).md",
     "Notes&Guides/SpringBoot/04-Spring-Security/02-Spring-Security-Intro.md",
     "Notes&Guides/SpringBoot/04-Spring-Security/01-Intro to WebSec.md",
-    "Notes&Guides/SpringBoot/03-Layered-Architecture/07-Field-Validation-Error-Handling.md",
     "Notes&Guides/SpringBoot/Spring-AI",
     "Notes&Guides/SpringBoot/Media",
     "Notes&Guides/SpringBoot/Extra",

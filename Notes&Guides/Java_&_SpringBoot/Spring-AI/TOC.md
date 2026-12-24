@@ -1,0 +1,22 @@
+# Spring-AI — TOC
+
+## Files
+- [introduction](introduction.md)
+  - [What is `Spring AI`](introduction.md#what-is-spring-ai)
+  - [`Spring AI` Properties](introduction.md#spring-ai-properties)
+  - [`Spring AI` Assumptions & Expectations](introduction.md#spring-ai-assumptions-expectations)
+    - [Assumptions (what must already be true)](introduction.md#assumptions-what-must-already-be-true)
+    - [Expectations (what you should get out of it)](introduction.md#expectations-what-you-should-get-out-of-it)
+  - [How `Spring AI` Works / Operate](introduction.md#how-spring-ai-works-operate)
+    - [1. Project setup (build time)](introduction.md#1-project-setup-build-time)
+    - [2. Auto-configuration (startup)](introduction.md#2-auto-configuration-startup)
+    - [3. The request path (runtime)](introduction.md#3-the-request-path-runtime)
+    - [4. Adding knowledge (RAG) — two phases](introduction.md#4-adding-knowledge-rag-two-phases)
+    - [5. Giving the model actions (tool calling)](introduction.md#5-giving-the-model-actions-tool-calling)
+    - [6. Observing it](introduction.md#6-observing-it)
+  - [`Spring AI` Use Cases](introduction.md#spring-ai-use-cases)
+  - [Pros & Cons](introduction.md#pros-cons)
+    - [Pros](introduction.md#pros)
+    - [Cons](introduction.md#cons)
+  - [Why We Needed `Spring AI`](introduction.md#why-we-needed-spring-ai)
+  - [References](introduction.md#references)

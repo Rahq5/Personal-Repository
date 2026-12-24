@@ -4,35 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "ab4709adb39f8f17",
+        "id": "477d3ca0317f4889",
         "type": "tabs",
         "children": [
           {
-            "id": "19b39c492fcb1dc4",
+            "id": "31d9dc1ea52c8d64",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "templates/ai_prompts/C4_ModelingProject.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "C4_ModelingProject"
-            }
-          },
-          {
-            "id": "3e0ad176b22a3a8d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "templates/ai_prompts/LearningFlow.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LearningFlow"
+              "title": "introduction"
             }
           }
         ]
@@ -54,8 +43,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "sortOrder": "byModifiedTime",
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -172,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes&Guides/Springboot Notes&Guides/SpringBoot Revising.md",
+                "file": "Notes&Guides/Java_&_SpringBoot/File_IO/introduction.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of SpringBoot Revising"
+              "title": "Outline"
             }
           }
         ],
@@ -186,8 +175,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 253.5,
-    "collapsed": true
+    "width": 253.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,24 +188,48 @@
       "bases:Create new base": false
     }
   },
-  "active": "19b39c492fcb1dc4",
+  "active": "31d9dc1ea52c8d64",
   "lastOpenFiles": [
-    "templates/ai_prompts/LearningFlow.md",
-    "templates/ai_prompts/C4_ModelingProject.md",
-    "DBs.md",
-    "README.md",
-    "Notes&Guides/Springboot Notes&Guides/SpringBoot Revising.md",
-    "Notes&Guides/Linux/Establishing_SSH_to_Server.md",
-    "Notes&Guides/Linux/Linux-cheat-sheet/Linux-cheat-sheet.md",
-    "Notes&Guides/Linux/Linux-cheat-sheet/~",
-    "Notes&Guides/Linux/Linux-cheat-sheet/images/permissions.png",
-    "Notes&Guides/Linux/Linux-cheat-sheet/images",
-    "Notes&Guides/Linux/Linux-cheat-sheet/README.md",
-    "Notes&Guides/Linux/Linux-cheat-sheet",
-    "Notes&Guides/Linux/All_Linux_Commands.md",
-    "Notes&Guides/Linux/Linux-cheat-sheet.md",
-    "Notes&Guides/Linux/README.md",
-    "Notes&Guides/README.md",
-    "Notes&Guides/Linux/GitHub SSH Key Setup.md"
+    "Notes&Guides/SpringBoot/Spring-AI/introduction.md",
+    "Notes&Guides/SpringBoot/Spring-AI/Prompt Enhancer with Spring AI.md",
+    "Notes&Guides/SpringBoot/Media/Untitled Diagram.jpg",
+    "Notes&Guides/SpringBoot/Media/Untitled Diagram.drawio.png",
+    "Notes&Guides/SpringBoot/Media/Screenshot From 2026-10-01 00-09-09.png",
+    "Notes&Guides/SpringBoot/Media/Screenshot From 2026-09-28 16-48-30.png",
+    "Notes&Guides/SpringBoot/Extra/SpringBoot-FileUpload-Streaming-Guide.md",
+    "Notes&Guides/SpringBoot/Extra/04-Break-Point-Sessions.md",
+    "Notes&Guides/SpringBoot/Extra/03-API-Testing-MockMVC.md",
+    "Notes&Guides/SpringBoot/Extra/02-OpenAPI-Documentation.md",
+    "Notes&Guides/SpringBoot/Extra/01-Ambiguous-Bean-Problem.md",
+    "Notes&Guides/SpringBoot/07-Beans/troubleshooting beans.md",
+    "Notes&Guides/SpringBoot/07-Beans/introduction.md",
+    "Notes&Guides/SpringBoot/05-Databases/08-Cascade.md",
+    "Notes&Guides/SpringBoot/05-Databases/07-Bidirectional-One-to-Many.md",
+    "Notes&Guides/SpringBoot/05-Databases/06-Derived-Query-Methods.md",
+    "Notes&Guides/SpringBoot/05-Databases/05-Many-to-One.md",
+    "Notes&Guides/SpringBoot/05-Databases/04-Lombok.md",
+    "Notes&Guides/SpringBoot/05-Databases/03-Basic-CRUD-Operations.md",
+    "Notes&Guides/SpringBoot/05-Databases/02-ORM.md",
+    "Notes&Guides/SpringBoot/05-Databases/01-H2-JPA-Introduction.md",
+    "Notes&Guides/SpringBoot/06-Front_End/introduction.md",
+    "Notes&Guides/SpringBoot/04-Spring-Security/03-Token_Based_Authentiation_(JWT).md",
+    "Notes&Guides/SpringBoot/04-Spring-Security/02-Spring-Security-Intro.md",
+    "Notes&Guides/SpringBoot/04-Spring-Security/01-Intro to WebSec.md",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture/07-Field-Validation-Error-Handling.md",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture/06-Exception-Handling.md",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture/05-REST-API.md",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture/04-Integration-Testing.md",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture/03-DI-Unit-Testing.md",
+    "Notes&Guides/SpringBoot/Spring-AI",
+    "Notes&Guides/SpringBoot/Media",
+    "Notes&Guides/SpringBoot/Extra",
+    "Notes&Guides/SpringBoot/07-Beans",
+    "Notes&Guides/SpringBoot/06-Front_End",
+    "Notes&Guides/SpringBoot/05-Databases",
+    "Notes&Guides/SpringBoot/04-Spring-Security",
+    "Notes&Guides/SpringBoot/03-Layered-Architecture",
+    "Notes&Guides/SpringBoot/02-MVC",
+    "Notes&Guides/SpringBoot/01-Introduction",
+    "Notes&Guides/Linux/Linux-cheat-sheet/images/permissions.png"
   ]
 }

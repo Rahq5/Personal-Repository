@@ -1,6 +1,6 @@
 # Troubleshooting Beans
 
-> Companion to [[introduction]]. This file is symptom-first: you see an error, you find it in the map, you apply the exact fix.
+> Companion to [[Notes&Guides/Java_&_SpringBoot/07-Beans/introduction]]. This file is symptom-first: you see an error, you find it in the map, you apply the exact fix.
 > It covers the three questions you asked:
 > 1. When do I use `@Autowired`?
 > 2. When do I add a `@Configuration` / `@Bean` file?
@@ -14,15 +14,15 @@ Do not guess. Follow the same order every time.
 
 ### Step 1 — Read the exception type, not just the message
 
-| Exception | What it means |
-|---|---|
-| `NoSuchBeanDefinitionException` | no bean definition matches the required type |
-| `NoUniqueBeanDefinitionException` | more than one bean matches, and no `@Primary`/`@Qualifier` decides |
-| `UnsatisfiedDependencyException` | a bean was found but one of its dependencies could not be satisfied |
-| `BeanCreationException` | the bean was found, but its creation method/constructor threw |
-| `BeanCurrentlyInCreationException` | circular dependency while creating beans |
-| `BeanDefinitionOverrideException` | two definitions with the same name, and overriding is disabled |
-| `BeanNotOfRequiredTypeException` | a bean exists with that name, but its type does not match |
+| Exception                          | What it means                                                       |
+| ---------------------------------- | ------------------------------------------------------------------- |
+| `NoSuchBeanDefinitionException`    | no bean definition matches the required type                        |
+| `NoUniqueBeanDefinitionException`  | more than one bean matches, and no `@Primary`/`@Qualifier` decides  |
+| `UnsatisfiedDependencyException`   | a bean was found but one of its dependencies could not be satisfied |
+| `BeanCreationException`            | the bean was found, but its creation method/constructor threw       |
+| `BeanCurrentlyInCreationException` | circular dependency while creating beans                            |
+| `BeanDefinitionOverrideException`  | two definitions with the same name, and overriding is disabled      |
+| `BeanNotOfRequiredTypeException`   | a bean exists with that name, but its type does not match           |
 
 ### Step 2 — Extract the exact injection point from the message
 
@@ -45,11 +45,11 @@ That gives you four facts:
 
 Ask one question: **is this class mine or third-party?**
 
-| Type | Registration |
-|---|---|
-| My class (`GradeService`, `GradeRepository`, `GradeController`) | stereotype annotation (`@Service`, `@Repository`, `@Controller`) + component scan |
-| Third-party class (`ChatClient`, `ModelMapper`, `RestClient`, `PasswordEncoder`) | `@Bean` method in a `@Configuration` class |
-| Value/DTO/entity | neither; create with `new` per call |
+| Type                                                                             | Registration                                                                      |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| My class (`GradeService`, `GradeRepository`, `GradeController`)                  | stereotype annotation (`@Service`, `@Repository`, `@Controller`) + component scan |
+| Third-party class (`ChatClient`, `ModelMapper`, `RestClient`, `PasswordEncoder`) | `@Bean` method in a `@Configuration` class                                        |
+| Value/DTO/entity                                                                 | neither; create with `new` per call                                               |
 
 ### Step 4 — Check whether the definition actually exists
 
@@ -215,15 +215,15 @@ The fix is not "add more `@Autowired`". The fix is to make the object a bean, or
 
 ### The decision
 
-| Your situation | Use |
-|---|---|
+| Your situation                                                  | Use                                                       |
+| --------------------------------------------------------------- | --------------------------------------------------------- |
 | The class is yours and has a no-arg (or injectable) constructor | `@Component` / `@Service` / `@Repository` / `@Controller` |
-| The class is third-party and you cannot edit it | `@Bean` method in `@Configuration` |
-| You need a configured instance built by a builder | `@Bean` method |
-| You need to choose an implementation at runtime | `@Bean` method with a condition or factory logic |
-| You need a destroy method or custom init | `@Bean(initMethod = ..., destroyMethod = ...)` |
-| You need to register the same type twice with different names | two `@Bean` methods |
-| The class is a DTO/entity/value | neither; use `new` or let Jackson/JPA create it |
+| The class is third-party and you cannot edit it                 | `@Bean` method in `@Configuration`                        |
+| You need a configured instance built by a builder               | `@Bean` method                                            |
+| You need to choose an implementation at runtime                 | `@Bean` method with a condition or factory logic          |
+| You need a destroy method or custom init                        | `@Bean(initMethod = ..., destroyMethod = ...)`            |
+| You need to register the same type twice with different names   | two `@Bean` methods                                       |
+| The class is a DTO/entity/value                                 | neither; use `new` or let Jackson/JPA create it           |
 
 ### Minimum shape
 
@@ -361,16 +361,16 @@ public ModelPromptResponseDTO sendMessage(UserPromptRequestDTO dto) {
 
 ### Decision table
 
-| Object | `new` inside the class | Register as bean |
-|---|---|---|
-| DTO / response / entity / value object | yes | no |
-| Repository, service, controller | no | yes |
-| Third-party client configured once | no | yes (`@Bean`) |
-| Object that must be mocked in unit tests | no | yes |
-| Object with `@Transactional` / `@Cacheable` | no | yes |
-| Object needed by more than one class | no | yes |
-| Short-lived helper with per-call state | yes | usually no |
-| Builder/factory already injected as a bean | yes, call `build()` | only if the product must be shared |
+| Object                                      | `new` inside the class | Register as bean                   |
+| ------------------------------------------- | ---------------------- | ---------------------------------- |
+| DTO / response / entity / value object      | yes                    | no                                 |
+| Repository, service, controller             | no                     | yes                                |
+| Third-party client configured once          | no                     | yes (`@Bean`)                      |
+| Object that must be mocked in unit tests    | no                     | yes                                |
+| Object with `@Transactional` / `@Cacheable` | no                     | yes                                |
+| Object needed by more than one class        | no                     | yes                                |
+| Short-lived helper with per-call state      | yes                    | usually no                         |
+| Builder/factory already injected as a bean  | yes, call `build()`    | only if the product must be shared |
 
 **Rule:** `new` for **values**, injection for **collaborators**.
 

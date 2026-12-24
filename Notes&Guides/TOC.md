@@ -1,0 +1,221 @@
+# Notes & Guides — TOC
+
+> Main table of contents (3 levels, files only).
+
+## AI tree
+- [AI Tree TOC](AI%20tree/TOC.md)
+- [AI Root](AI%20tree/AI_Root.md)
+- [Machine Learning](AI%20tree/Machine%20learning.md)
+- [Neural Networks](AI%20tree/Neural_Network.md)
+- [Transformer Architecture](AI%20tree/Transformer%20Architecture.md)
+- [Diffusion Model](AI%20tree/Diffusion%20model.md)
+- [GAN Architecture](AI%20tree/GAN%20Architechture.md)
+- [Encoder-Decoder](AI%20tree/Encoder-Decoder%20Architecture.md)
+- [Generative AI](AI%20tree/Generative%20AI.md)
+- [LLM](AI%20tree/LLM.md)
+- [LLM Inference](AI%20tree/LLM-Inference.md)
+- [RAG Notes](AI%20tree/RAG%20Notes.md)
+- [RAG Notes 2](AI%20tree/RAG%20Notes%202.md)
+- [NLP](AI%20tree/Natural%20Language%20Processing.md)
+- [Prompt Enhancer](AI%20tree/Prompt%20Enhancer.md)
+- [AI Eng. in Java vs Python](AI%20tree/AI%20Engineering%20in%20Java%20instead%20of%20Python.md)
+- [Research: Not Forgetting](AI%20tree/Research%20%28TheArtOfNotForgetting%29.md)
+- Diagram / Images
+  - [AI Tree Diagram](AI%20tree/diagram/WholeAITree.png)
+  - [AI Tree Drawio Backup](AI%20tree/diagram/.$AI_Tree.drawio.bkp)
+  - [Screenshot 2026-08-09](AI%20tree/images/Screenshot%20From%202026-08-09%2017-30-13.png)
+  - [Screenshot 2026-10-27](AI%20tree/images/Screenshot%20From%202026-10-27%2017-21-25.png)
+
+## C and C++
+- [C Notes](C_and_C++/C.md)
+
+## Daily Reports
+- [CCSP Reports](DailyReports/CCSP_DailyReports/2026-07-25.md) *(folder: CCSP_DailyReports)*
+- [Leap Reports](DailyReports/LeapDailyReports/Leap%20daily%20reports.md) *(folder: LeapDailyReports)*
+- [Leap Reports (Aligned)](DailyReports/LeapDailyReports_aligned/LeapDailyReports.zip) *(folder: LeapDailyReports_aligned)*
+- [Report Template](DailyReports/template/2026-07-25.md)
+- CCSP_DailyReports
+  - [2026-07-25](DailyReports/CCSP_DailyReports/2026-07-25.md)
+  - [2026-07-27](DailyReports/CCSP_DailyReports/2026-07-27.md)
+  - [2026-08-09](DailyReports/CCSP_DailyReports/2026-08-09.md)
+  - [2026-08-12](DailyReports/CCSP_DailyReports/2026-08-12.md)
+  - [2026-08-18](DailyReports/CCSP_DailyReports/2026-08-18.md)
+  - [2026-08-23](DailyReports/CCSP_DailyReports/2026-08-23.md)
+  - [2026-08-25](DailyReports/CCSP_DailyReports/2026-08-25.md)
+  - [2026-09-01](DailyReports/CCSP_DailyReports/2026-09-01.md)
+  - [2026-09-06](DailyReports/CCSP_DailyReports/2026-09-06.md)
+  - [2026-09-07](DailyReports/CCSP_DailyReports/2026-09-07.md)
+  - [2026-09-08](DailyReports/CCSP_DailyReports/2026-09-08.md)
+  - [2026-09-28](DailyReports/CCSP_DailyReports/2026-09-28.md)
+- LeapDailyReports
+  - [Leap daily reports (index)](DailyReports/LeapDailyReports/Leap%20daily%20reports.md)
+  - [2026-07-14](DailyReports/LeapDailyReports/2026-07-14.md)
+  - [2026-07-15](DailyReports/LeapDailyReports/2026-07-15.md)
+  - [2026-07-16](DailyReports/LeapDailyReports/2026-07-16.md)
+  - [2026-07-17](DailyReports/LeapDailyReports/2026-07-17.md)
+  - [2026-07-20](DailyReports/LeapDailyReports/2026-07-20.md)
+  - [2026-07-24 to 26](DailyReports/LeapDailyReports/2026-07-24%20until%202026-07-26.md)
+  - [2026-07-28](DailyReports/LeapDailyReports/2026-07-28.md)
+  - [2026-07-29](DailyReports/LeapDailyReports/2026-07-29.md)
+  - [2026-07-30](DailyReports/LeapDailyReports/2026-07-30.md)
+  - [2026-08-02](DailyReports/LeapDailyReports/2026-08-02.md)
+  - [2026-08-03](DailyReports/LeapDailyReports/2026-08-03.md)
+  - [2026-08-04](DailyReports/LeapDailyReports/2026-08-04.md)
+  - [2026-08-05](DailyReports/LeapDailyReports/2026-08-05.md)
+  - [06-08-2026](DailyReports/LeapDailyReports/06-08-2026.md)
+  - [09-08-2026](DailyReports/LeapDailyReports/09-08-2026.md)
+  - [10-08-2026](DailyReports/LeapDailyReports/10-08-2026.md)
+  - [11-08-2026](DailyReports/LeapDailyReports/11-08-2026.md)
+  - [12-08-2026](DailyReports/LeapDailyReports/12-08-2026.md)
+  - [13-08-2026](DailyReports/LeapDailyReports/13-08-2026.md)
+  - [16-08-2026](DailyReports/LeapDailyReports/16-08-2026.md)
+  - [17-08-2026](DailyReports/LeapDailyReports/17-08-2026.md)
+  - [2026-08-23](DailyReports/LeapDailyReports/2026-08-23.md)
+  - [2026-08-24](DailyReports/LeapDailyReports/2026-08-24.md)
+  - [2026-08-25](DailyReports/LeapDailyReports/2026-08-25.md)
+  - [2026-08-26](DailyReports/LeapDailyReports/2026-08-26.md)
+  - [2026-08-30](DailyReports/LeapDailyReports/2026-08-30.md)
+  - [2026-08-31](DailyReports/LeapDailyReports/2026-08-31.md)
+  - [2026-09-01](DailyReports/LeapDailyReports/2026-09-01.md)
+  - [2026-09-02](DailyReports/LeapDailyReports/2026-09-02.md)
+  - [2026-09-03](DailyReports/LeapDailyReports/2026-09-03.md)
+  - [2026-09-06](DailyReports/LeapDailyReports/2026-09-06.md)
+  - [2026-09-07](DailyReports/LeapDailyReports/2026-09-07.md)
+  - [2026-09-13](DailyReports/LeapDailyReports/2026-09-13.md)
+  - [2026-09-14](DailyReports/LeapDailyReports/2026-09-14.md)
+  - [2026-09-16](DailyReports/LeapDailyReports/2026-09-16.md)
+  - [2026-09-17](DailyReports/LeapDailyReports/2026-09-17.md)
+  - [2026-09-21](DailyReports/LeapDailyReports/2026-09-21.md)
+  - [2026-09-22](DailyReports/LeapDailyReports/2026-09-22.md)
+
+## Java & Spring Boot
+- [Java/Spring TOC](Java_&_SpringBoot/TOC.md)
+- 01-Introduction
+  - [Spring Boot Basics](Java_&_SpringBoot/01-Introduction/01-Spring-Boot-Basics.md)
+  - [Client/Server Architecture](Java_&_SpringBoot/01-Introduction/02-Client-Server-Architecture.md)
+  - [Maven Dependencies](Java_&_SpringBoot/01-Introduction/03-Adding-Dependencies-Maven.md)
+- 02-MVC
+  - [MVC Architecture](Java_&_SpringBoot/02-MVC/01-MVC-Architecture.md)
+  - [Creating Controller](Java_&_SpringBoot/02-MVC/02-Creating-Controller.md)
+  - [Creating Model](Java_&_SpringBoot/02-MVC/03-Creating-Model.md)
+  - [Field Validation](Java_&_SpringBoot/02-MVC/04-Field-Validation.md)
+- 03-Layered-Architecture
+  - [Layered Architecture](Java_&_SpringBoot/03-Layered-Architecture/01-Layered-Architecture-Overview.md)
+  - [Beans & DI](Java_&_SpringBoot/03-Layered-Architecture/02-Beans-and-DI.md)
+  - [DI Unit Testing](Java_&_SpringBoot/03-Layered-Architecture/03-DI-Unit-Testing.md)
+  - [Integration Testing](Java_&_SpringBoot/03-Layered-Architecture/04-Integration-Testing.md)
+  - [REST API](Java_&_SpringBoot/03-Layered-Architecture/05-REST-API.md)
+  - [Exception Handling](Java_&_SpringBoot/03-Layered-Architecture/06-Exception-Handling.md)
+  - [Validation & Errors](Java_&_SpringBoot/03-Layered-Architecture/07-Field-Validation-Error-Handling.md)
+- 04-Spring-Security
+  - [Web Security Intro](Java_&_SpringBoot/04-Spring-Security/01-Intro%20to%20WebSec.md)
+  - [Spring Security Intro](Java_&_SpringBoot/04-Spring-Security/02-Spring-Security-Intro.md)
+  - [JWT Auth](Java_&_SpringBoot/04-Spring-Security/03-Token_Based_Authentiation_%28JWT%29.md)
+- 05-Databases
+  - [H2 & JPA Intro](Java_&_SpringBoot/05-Databases/01-H2-JPA-Introduction.md)
+  - [ORM](Java_&_SpringBoot/05-Databases/02-ORM.md)
+  - [Basic CRUD](Java_&_SpringBoot/05-Databases/03-Basic-CRUD-Operations.md)
+  - [Lombok](Java_&_SpringBoot/05-Databases/04-Lombok.md)
+  - [Many-to-One](Java_&_SpringBoot/05-Databases/05-Many-to-One.md)
+  - [Derived Queries](Java_&_SpringBoot/05-Databases/06-Derived-Query-Methods.md)
+  - [One-to-Many](Java_&_SpringBoot/05-Databases/07-Bidirectional-One-to-Many.md)
+  - [Cascade](Java_&_SpringBoot/05-Databases/08-Cascade.md)
+- 06-Front_End
+  - [Front-End Intro](Java_&_SpringBoot/06-Front_End/introduction.md)
+- 07-Beans
+  - [Beans Intro](Java_&_SpringBoot/07-Beans/introduction.md)
+  - [Bean Troubleshooting](Java_&_SpringBoot/07-Beans/troubleshooting%20beans.md)
+- Extra
+  - [Ambiguous Bean](Java_&_SpringBoot/Extra/01-Ambiguous-Bean-Problem.md)
+  - [OpenAPI Docs](Java_&_SpringBoot/Extra/02-OpenAPI-Documentation.md)
+  - [API Testing (MockMVC)](Java_&_SpringBoot/Extra/03-API-Testing-MockMVC.md)
+  - [Break Point Sessions](Java_&_SpringBoot/Extra/04-Break-Point-Sessions.md)
+  - [File Upload Streaming Guide](Java_&_SpringBoot/Extra/SpringBoot-FileUpload-Streaming-Guide.md)
+- File_IO
+  - [File I/O Intro](Java_&_SpringBoot/File_IO/introduction.md)
+- Spring-AI
+  - [Spring AI Intro](Java_&_SpringBoot/Spring-AI/introduction.md)
+- Media
+  - [Screenshot 2026-09-28](Java_&_SpringBoot/Media/Screenshot%20From%202026-09-28%2016-48-30.png)
+  - [Screenshot 2026-10-01](Java_&_SpringBoot/Media/Screenshot%20From%202026-10-01%2000-09-09.png)
+  - [Untitled Diagram (png)](Java_&_SpringBoot/Media/Untitled%20Diagram.drawio.png)
+  - [Untitled Diagram (jpg)](Java_&_SpringBoot/Media/Untitled%20Diagram.jpg)
+
+## Kaust-Python
+- [Python Basics](Kaust-Python/PythonBasics.md)
+- media
+  - [Pasted image 20251118214808](Kaust-Python/media/Pasted%20image%2020251118214808.png)
+  - [Pasted image 20251118214858](Kaust-Python/media/Pasted%20image%2020251118214858.png)
+  - [Pasted image 20251118214912](Kaust-Python/media/Pasted%20image%2020251118214912.png)
+  - [Screenshot 2025-10-11](Kaust-Python/media/Screenshot%20From%202025-10-11%2021-06-05.png)
+  - [Screenshot 2025-11-11](Kaust-Python/media/Screenshot%20From%202025-11-11%2017-55-41.png)
+  - [Screenshot 2025-11-12](Kaust-Python/media/Screenshot%20From%202025-11-12%2018-16-30.png)
+  - [Screenshot 2025-11-27](Kaust-Python/media/Screenshot%20From%202025-11-27%2014-08-59.png)
+  - [Screenshot 2025-12-10](Kaust-Python/media/Screenshot%20From%202025-12-10%2021-21-52.png)
+  - [Screenshot 2025-12-11 (15-28-03)](Kaust-Python/media/Screenshot%20From%202025-12-11%2015-28-03.png)
+  - [Screenshot 2025-12-11 (15-31-30)](Kaust-Python/media/Screenshot%20From%202025-12-11%2015-31-30.png)
+  - [Screenshot 2025-12-11 (16-14-01)](Kaust-Python/media/Screenshot%20From%202025-12-11%2016-14-01.png)
+  - [Screenshot 2025-12-11 (16-20-21)](Kaust-Python/media/Screenshot%20From%202025-12-11%2016-20-21.png)
+  - [Screenshot 2025-12-11 (19-20-32)](Kaust-Python/media/Screenshot%20From%202025-12-11%2019-20-32.png)
+  - [Screenshot 2025-12-11 (19-20-39)](Kaust-Python/media/Screenshot%20From%202025-12-11%2019-20-39.png)
+
+## LeapWork (don't push)
+- [Musheer Diagram Notes](LeapWork_%28dont%20push%29/Explaining%20Musheer%20diagram.md)
+- [Exploring Shoura](LeapWork_%28dont%20push%29/exploring%20shoura.md)
+- [Intern Assignment: Legal Crawler](LeapWork_%28dont%20push%29/intern_assignment_legal_crawler.md)
+- [RAG Diagrams (drawio)](LeapWork_%28dont%20push%29/RAG_DiagramsForLEAP.drawio)
+- [RAG Diagrams Backup](LeapWork_%28dont%20push%29/.$RAG_DiagramsForLEAP.drawio.bkp.drawio)
+
+## Linux
+- quickGuides
+  - [Linux Cheat Sheet](Linux/quickGuides/Linux-cheat-sheet.md)
+  - [GitHub CLI (gh) Cheat Sheet](Linux/quickGuides/gh_GithubFromCli_CheatSheet.md)
+  - [GitHub SSH Key Setup](Linux/quickGuides/GitHub_SSH_Key_Setup.md)
+  - [Establishing SSH to Server](Linux/quickGuides/Establishing_SSH_to_Server.md)
+
+## Node.js
+- [JS Concepts](Node.js/JS%20Concepts.md)
+- [HTTP Node Guide](Node.js/http-node-guide.md)
+- media
+  - [Screenshot 2025-07-07](Node.js/media/Screenshot%202025-07-07%20003836.png)
+  - [Screenshot 2025-08-04](Node.js/media/Screenshot_20250804_113418_Samsung%20Notes.jpg)
+  - [Screenshot 2025-08-16 (195221)](Node.js/media/Screenshot%202025-08-16%20195221.png)
+  - [Screenshot 2025-08-16 (195243)](Node.js/media/Screenshot%202025-08-16%20195243.png)
+  - [Screenshot 2025-08-16 (202757)](Node.js/media/Screenshot%202025-08-16%20202757.png)
+  - [Screenshot 2025-08-21 (225126)](Node.js/media/Screenshot%202025-08-21%20225126.png)
+  - [Screenshot 2025-08-21 (225255)](Node.js/media/Screenshot%202025-08-21%20225255.png)
+  - [Screenshot 2025-08-25 (150537)](Node.js/media/Screenshot%202025-08-25%20150537.png)
+  - [Screenshot 2025-08-25 (193220)](Node.js/media/Screenshot%202025-08-25%20193220.png)
+  - [Screenshot 2025-08-25 (194557)](Node.js/media/Screenshot%202025-08-25%20194557.png)
+  - [Screenshot 2025-08-25 (204218)](Node.js/media/Screenshot%202025-08-25%20204218.png)
+  - [Screenshot 2025-08-25 (204855)](Node.js/media/Screenshot%202025-08-25%20204855.png)
+  - [Screenshot 2025-08-25 (210954)](Node.js/media/Screenshot%202025-08-25%20210954.png)
+  - [Screenshot 2025-08-25 (211000)](Node.js/media/Screenshot%202025-08-25%20211000.png)
+  - [Screenshot 2025-08-26 (201125)](Node.js/media/Screenshot%202025-08-26%20201125.png)
+  - [Screenshot 2025-08-26 (201909)](Node.js/media/Screenshot%202025-08-26%20201909.png)
+  - [Screenshot 2025-08-26 (232227)](Node.js/media/Screenshot%202025-08-26%20232227.png)
+  - [Screenshot 2025-09-29 (01-18-12)](Node.js/media/Screenshot%20from%202025-09-29%2001-18-12.png)
+  - [Screenshot 2025-09-29 (01-57-40)](Node.js/media/Screenshot%20from%202025-09-29%2001-57-40.png)
+  - [Screenshot 2025-09-29 (01-58-13)](Node.js/media/Screenshot%20from%202025-09-29%2001-58-13.png)
+  - [Screenshot 2025-09-29 (02-02-30 1)](Node.js/media/Screenshot%20from%202025-09-29%2002-02-30%201.png)
+  - [Screenshot 2025-09-29 (02-02-30)](Node.js/media/Screenshot%20from%202025-09-29%2002-02-30.png)
+  - [Screenshot 2025-10-01](Node.js/media/Screenshot%20from%202025-10-01%2022-37-24.png)
+
+## Rust
+- [01 Intro to Rust](Rust/01-Introduction_To_Rust.md)
+- [02 Guessing Game](Rust/02-Building_Guessing_game.md)
+- [03 Common Concepts](Rust/03-Rust_Common_Concepts.md)
+- [04 Ownership](Rust/04-Ownership.md)
+- [05 References & Borrowing](Rust/05-References_And_Borrowing.md)
+- [06 Structs](Rust/06-Structs.md)
+- [07 Enums](Rust/07-Enums.md)
+- [08 Packages, Crates, Modules](Rust/08-Packages%2C%20Crates%20and%20modules.md)
+- [09 Input & Output Files](Rust/09-Input_and_Output_Files.md)
+
+## System Design
+- [Intro to System Design](system%20design/Introduction%20to%20System%20Design.md)
+
+## Root Notes (Notes&Guides)
+- [C1 System Context](c1-system-context.md)
+- [C2 Container](c2-container.md)
+- [C3 Component](c3-component.md)
